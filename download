@@ -1,0 +1,16 @@
+chroot/
+binary/
+cache/
+.build/
+*.iso
+*.img
+*.log
+*.contents
+*.files
+*.packages
+live-image-*
+config/binary
+config/bootstrap
+config/chroot
+config/common
+config/source
